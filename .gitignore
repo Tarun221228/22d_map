@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Video files (too large for git)
+*.MOV
+*.mov
+*.mp4
+*.MP4
+*.avi
+
+# Output files
+output/
+
+# Preview frames
+preview/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
